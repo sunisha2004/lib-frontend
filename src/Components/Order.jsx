@@ -13,7 +13,7 @@ const Order = () => {
         const fetchOrders = async () => {
             try {
                 setLoading(true);
-                const response = await axios.get('http://localhost:3002/api/orders', {
+                const response = await axios.get('https://lib-backend-dvjk.onrender.com/api/orders', {
                     headers: { Authorization: `Bearer ${token}` }
                 });
                 setOrders(response.data);
@@ -32,7 +32,7 @@ const Order = () => {
         if (!orderId) return;
         setClickedButtons(prev => ({ ...prev, [orderId]: 'confirm' }));
         try {
-            await axios.put(`http://localhost:3002/api/orders/${orderId}/confirm`, {}, {
+            await axios.put(`https://lib-backend-dvjk.onrender.com/api/orders/${orderId}/confirm`, {}, {
                 headers: { Authorization: `Bearer ${token}` }
             });
             setOrders(prevOrders => prevOrders.map(order =>
@@ -47,7 +47,7 @@ const Order = () => {
         if (!orderId) return;
         setClickedButtons(prev => ({ ...prev, [orderId]: 'return' }));
         try {
-            await axios.put(`http://localhost:3002/api/orders/${orderId}/return`, {}, {
+            await axios.put(`https://lib-backend-dvjk.onrender.com/api/orders/${orderId}/return`, {}, {
                 headers: { Authorization: `Bearer ${token}` }
             });
             setOrders(prevOrders => prevOrders.map(order =>

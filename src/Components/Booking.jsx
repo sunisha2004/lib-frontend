@@ -16,7 +16,7 @@ const Booking = () => {
     useEffect(() => {
         const fetchBookDetails = async () => {
             try {
-                const res = await axios.get(`http://localhost:3002/api/getbook/${bookId}`, {
+                const res = await axios.get(`https://lib-backend-dvjk.onrender.com/api/getbook/${bookId}`, {
                     headers: { Authorization: `Bearer ${token}` },
                 });
 
@@ -44,7 +44,7 @@ const Booking = () => {
     const handleConfirmBooking = async () => {
         try {
             const res = await axios.post(
-                `http://localhost:3002/api/book/${bookId}/reserve`,
+                `https://lib-backend-dvjk.onrender.com/api/book/${bookId}/reserve`,
                 {},
                 { headers: { Authorization: `Bearer ${token}` } }
             );

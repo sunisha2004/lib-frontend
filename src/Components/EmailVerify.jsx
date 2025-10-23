@@ -14,7 +14,7 @@ function EmailVerify() {
     e.preventDefault()
     try{
         console.log(email);
-        const res = await axios.post('http://localhost:3002/api/verifyRegister',{email})
+        const res = await axios.post('https://lib-backend-dvjk.onrender.com/api/verifyRegister',{email})
         console.log(res);
         if(res.status == 200) {
             alert(res.data.msg)

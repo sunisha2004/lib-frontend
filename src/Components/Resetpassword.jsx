@@ -18,7 +18,7 @@ const ResetPassword = () => {
     }
 
     try {
-      const res = await axios.put("http://localhost:3002/api/updatePassword", {
+      const res = await axios.put("https://lib-backend-dvjk.onrender.com/api/updatePassword", {
         email,
         pass,
         cpass,

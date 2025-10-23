@@ -12,7 +12,7 @@ const Profile = () => {
   useEffect(() => {
     const fetchUser = async () => {
       try {
-        const res = await axios.get("http://localhost:3002/api/profile", {
+        const res = await axios.get("https://lib-backend-dvjk.onrender.com/api/profile", {
           headers: { Authorization: `Bearer ${token}` },
         });
         console.log("Profile API Response:", res.data);
@@ -37,7 +37,7 @@ const Profile = () => {
   const handleSubmit = async (e) => {
     e.preventDefault();
     try {
-      const res = await axios.put("http://localhost:3002/api/updateUser", formData, {
+      const res = await axios.put("https://lib-backend-dvjk.onrender.com/api/updateUser", formData, {
         headers: { Authorization: `Bearer ${token}`, "Content-Type": "application/json" },
       });
       if (res.status === 200) {

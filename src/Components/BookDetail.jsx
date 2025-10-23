@@ -16,7 +16,7 @@ const BookDetail = () => {
     const fetchBookDetails = async () => {
       try {
         const res = await axios.get(
-          `http://localhost:3002/api/getbook/${bookId}`,
+          `https://lib-backend-dvjk.onrender.com/api/getbook/${bookId}`,
           { headers: { Authorization: `Bearer ${token}` } }
         );
 
@@ -30,7 +30,7 @@ const BookDetail = () => {
 
     const fetchUserProfile = async () => {
       try {
-        const res = await axios.get("http://localhost:3002/api/profile", {
+        const res = await axios.get("https://lib-backend-dvjk.onrender.com/api/profile", {
           headers: { Authorization: `Bearer ${token}` },
         });
 
@@ -51,7 +51,7 @@ const BookDetail = () => {
 
     const fetchBookingHistory = async () => {
       try {
-        const res = await axios.get("http://localhost:3002/api/booking/history", {
+        const res = await axios.get("https://lib-backend-dvjk.onrender.com/api/booking/history", {
           headers: { Authorization: `Bearer ${token}` },
         });
 

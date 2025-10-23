@@ -15,7 +15,7 @@ const Dashboard = () => {
 
     const fetchUserRole = async () => {
       try {
-        const res = await axios.get("http://localhost:3002/api/profile", {
+        const res = await axios.get("https://lib-backend-dvjk.onrender.com/api/profile", {
           headers: { Authorization: `Bearer ${token}` },
         });
 

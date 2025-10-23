@@ -9,7 +9,7 @@ const VerifyEmail = () => {
   const handleVerifyEmail = async (e) => {
     e.preventDefault();
     try {
-      const res = await axios.post("http://localhost:3002/api/verifyEmail", { email });
+      const res = await axios.post("https://lib-backend-dvjk.onrender.com/api/verifyEmail", { email });
 
       if (res.status === 200) {
         setMessage("Verification email sent! Please check your inbox.");

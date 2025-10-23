@@ -40,7 +40,7 @@ const Register = () => {
 
     try {
       const response = await axios.post(
-        "http://localhost:3002/api/adduser",
+        "https://lib-backend-dvjk.onrender.com/api/adduser",
         formData
       );
       setSuccess(response.data.msg);

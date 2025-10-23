@@ -14,7 +14,7 @@ const History = () => {
   const fetchHistory = async () => {
     try {
       setLoading(true);
-      const res = await axios.get("http://localhost:3002/api/booking/history", {
+      const res = await axios.get("https://lib-backend-dvjk.onrender.com/api/booking/history", {
         headers: { Authorization: `Bearer ${token}` },
       });
 

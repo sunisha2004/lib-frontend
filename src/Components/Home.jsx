@@ -25,7 +25,7 @@ const Home = ({ name = "" }) => {
   useEffect(() => {
     const fetchBooks = async () => {
       try {
-        const res = await axios.get("http://localhost:3002/api/getallbooks");
+        const res = await axios.get("https://lib-backend-dvjk.onrender.com/api/getallbooks");
         if (res.status === 200) {
           setBooks(res.data.books);
         }

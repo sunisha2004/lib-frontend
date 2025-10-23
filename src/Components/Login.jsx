@@ -17,7 +17,7 @@ const Login = () => {
         }
 
         try {
-            const response = await axios.post("http://localhost:3002/api/login", {
+            const response = await axios.post("https://lib-backend-dvjk.onrender.com/api/login", {
                 email,
                 pass: password,
             });
