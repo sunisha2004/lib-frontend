@@ -1,7 +1,7 @@
 
 import axios from 'axios';
 import React, { useEffect, useState } from 'react';
-import "./scss/Order.scss";
+import "./scss/order.scss";
 
 const Order = () => {
     const token = localStorage.getItem('token');
